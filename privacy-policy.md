@@ -31,7 +31,7 @@ The app keeps the information your shop enters to run its business:
 - **Your shop's details** (name, address, logo) printed on documents.
 
 This information is stored only on the computer where the app is
-installed, in a database encrypted with SQLCipher (AES-256). Automatic and
+installed, in a database encrypted with (AES-256). Automatic and
 manual backups are encrypted the same way and saved where you choose
 (by default, Documents\PhoneRepair Manager\Backups).
 
